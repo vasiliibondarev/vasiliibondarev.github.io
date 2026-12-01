@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vasilii Bondarev</title>
+<meta name="description" content="Vasilii Bondarev, Ph.D. candidate in Economics at the University of Michigan. Microeconomic theory, information and mechanism design, platforms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1f1f1f;
+    --muted: #6b6b6b;
+    --rule: #e4e2dd;
+    --accent: #00274c;
+    --bg: #fdfcfa;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    line-height: 1.6;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 72px 28px 56px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(0,39,76,.25); }
+  a:hover { border-bottom-color: var(--accent); }
+
+  header { display: flex; gap: 36px; align-items: center; margin-bottom: 56px; }
+  header img { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; flex-shrink: 0; filter: grayscale(15%); }
+  h1 { font-weight: 500; font-size: 2.1rem; letter-spacing: .01em; margin: 0 0 4px; line-height: 1.2; }
+  .role { color: var(--muted); margin: 0 0 14px; }
+  .links { font-size: .95rem; margin: 0; }
+  .links a { margin-right: 18px; }
+
+  h2 {
+    font-weight: 500; font-size: .8rem; text-transform: uppercase; letter-spacing: .14em;
+    color: var(--muted); margin: 52px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 14px; }
+
+  .paper { margin-bottom: 26px; }
+  .paper .title { font-weight: 500; font-size: 1.08rem; }
+  .paper .meta { color: var(--muted); font-style: italic; font-size: .95rem; }
+  .paper .abstract { margin-top: 6px; font-size: .97rem; }
+  .paper .actions { font-size: .9rem; margin-top: 4px; }
+
+  .earlier .item { margin-bottom: 16px; font-size: .97rem; }
+  .earlier .item .title { font-weight: 500; }
+  .earlier .item .meta { color: var(--muted); font-style: italic; }
+
+  footer { margin-top: 72px; color: var(--muted); font-size: .85rem; }
+
+  @media (max-width: 600px) {
+    body { font-size: 18px; }
+    main { padding-top: 44px; }
+    header { flex-direction: column; align-items: flex-start; gap: 22px; }
+    header img { width: 132px; height: 132px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <img src="photo.jpg" alt="Portrait of Vasilii Bondarev">
+    <div>
+      <h1>Vasilii Bondarev</h1>
+      <p class="role">Ph.D. Candidate in Economics<br>University of Michigan</p>
+      <p class="links">
+        <a href="mailto:vdbond@umich.edu">vdbond@umich.edu</a>
+        <a href="cv.pdf">CV</a>
+        <a href="https://www.linkedin.com/in/vasilii-bondarev-a8652743b/">LinkedIn</a>
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>I am a Ph.D. candidate in Economics at the University of Michigan, where I am also completing an M.S. in Mathematics. My research is in microeconomic theory, with interests in game theory, information and mechanism design, platforms, and optimal contracts.</p>
+    <p>Before Michigan, I received an M.A. in Economics (summa cum laude) from the New Economic School and a B.A. in Oriental and African Studies from Lomonosov Moscow State University.</p>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+
+    <div class="paper">
+      <div class="title"><a href="https://drive.google.com/file/d/13X8DtHEemzM_nkm4Tk8lMKo7A6H4FPwG/view?usp=sharing">Optimal Feed Design with Endogenous Content Supply</a></div>
+      <div class="meta">Working paper</div>
+      <p class="abstract">I develop a model of feed design in which creators compete for viewers and users choose whether to watch the feed as a whole. Recommending niche posts beyond their core audience can sustain content for smaller groups, and the platform can serve more groups than a welfare-maximizing planner even when every viewer earns zero surplus. Even the best decentralized equilibrium for users can do worse than the platform in terms of surplus and user representation.</p>
+    </div>
+
+    <div class="paper">
+      <div class="title">Dynamic Incentives and Optimal Evaluation</div>
+      <div class="meta">Work in progress</div>
+      <p class="abstract">I study decision-making under asymmetric information using continuous-time stochastic processes, optimal stopping, and mechanism design, and characterize the optimal contracts that balance screening existing skills, incentivizing skill acquisition, and eliciting truthful progress reports, with applications to employee evaluation and promotion.</p>
+    </div>
+  </section>
+
+  <section class="earlier">
+    <h2>Earlier projects</h2>
+
+    <div class="item">
+      <div class="title"><a href="https://drive.google.com/file/d/1Xr2CNFehwh56ssN-PpdxL1kAOL--nof3/view?usp=sharing">Cybersecurity Investment and Insurance against Hackers&rsquo; Attacks</a></div>
+      <div class="meta">Master&rsquo;s thesis, New Economic School, 2023</div>
+      A model in which firms invest in cybersecurity and insure against losses from attacks, showing when insurance and security investment are substitutes or complements, and how competition for the hacker&rsquo;s attention can lead to over- or underinvestment.
+    </div>
+
+    <div class="item">
+      <div class="title"><a href="https://drive.google.com/file/d/1_OQBVhVVDVW6ZiiH009JCY1yuKmz9O3q/view?usp=sharing">Ethnic Discrimination in the Courts of Russia</a></div>
+      <div class="meta">New Economic School, 2023</div>
+      Using court decisions on theft cases in Moscow and a Heckman selection model, finds no ethnic bias in sentence length but robust evidence that Russians are more likely than migrants to receive a suspended sentence.
+    </div>
+  </section>
+
+  <section>
+    <h2>Teaching</h2>
+    <p>University of Michigan (GSI, 2024–present): Strategy and Game Theory.<br>
+    New Economic School (TA, 2022–2023): graduate Mathematics for Economists, Macroeconomics, Econometrics, and Financial Markets. Best Teaching Assistant, 2023.</p>
+  </section>
+
+  <footer>Department of Economics, University of Michigan · Ann Arbor, MI</footer>
+
+</main>
+</body>
+</html>
